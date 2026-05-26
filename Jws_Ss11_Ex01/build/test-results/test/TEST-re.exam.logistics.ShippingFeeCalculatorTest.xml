@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="re.exam.logistics.ShippingFeeCalculatorTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-05-26T01:04:39.140Z" hostname="MacBookAir.lan" time="0.045">
+  <properties/>
+  <testcase name="Test 4: distance exactly 10km and 50km" classname="re.exam.logistics.ShippingFeeCalculatorTest" time="0.032"/>
+  <testcase name="Test 5: invalid input throws IllegalArgumentException" classname="re.exam.logistics.ShippingFeeCalculatorTest" time="0.002"/>
+  <testcase name="Test 2: weight &gt; 1kg (integer), distance 10-50km" classname="re.exam.logistics.ShippingFeeCalculatorTest" time="0.001"/>
+  <testcase name="Test 3: weight is decimal (1.5kg), distance &gt; 50km" classname="re.exam.logistics.ShippingFeeCalculatorTest" time="0.001"/>
+  <testcase name="Test 1: weight &lt;= 1kg, distance &lt; 10km" classname="re.exam.logistics.ShippingFeeCalculatorTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
